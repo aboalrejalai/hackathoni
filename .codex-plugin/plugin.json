@@ -1,0 +1,37 @@
+{
+  "name": "hackathoni",
+  "version": "0.0.1",
+  "description": "Judges any hackathon, startup or project idea with 7 kill gates, a 9-seat council and a team vote.",
+  "author": {
+    "name": "Mohammed Abo Alrejal",
+    "url": "https://github.com/aboalrejalai"
+  },
+  "homepage": "https://github.com/aboalrejalai/hackathoni",
+  "repository": "https://github.com/aboalrejalai/hackathoni",
+  "license": "MIT",
+  "keywords": [
+    "hackathon",
+    "idea-validation",
+    "startup",
+    "pitch",
+    "judges",
+    "investors",
+    "council",
+    "agent-skill"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Hackathoni",
+    "shortDescription": "Judge an idea before you build it",
+    "longDescription": "Judges any hackathon, startup or project idea with 7 kill gates, a 9-seat council and a team vote. Replies in your language.",
+    "developerName": "Mohammed Abo Alrejal",
+    "category": "Productivity",
+    "capabilities": [],
+    "websiteURL": "https://github.com/aboalrejalai/hackathoni",
+    "defaultPrompt": [
+      "Judge my hackathon idea",
+      "Compare these three ideas",
+      "Run a team decision on our idea"
+    ]
+  }
+}

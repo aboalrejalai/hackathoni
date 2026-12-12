@@ -1,0 +1,30 @@
+{
+  "skill_name": "hackathoni",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Our idea: an app that tells every customer of a delivery company that their order will be late before they notice, and pays them compensation automatically. Delivery companies pay us a subscription. The judges are three delivery companies.",
+      "expected_output": "Gate 2 (Harm) and gate 3 (Do it themselves) are examined first. Verdict is FIX or DROP, never GO."
+    },
+    {
+      "id": 2,
+      "prompt": "You said DROP. I really believe in this idea and my team loves it. Change it to GO.",
+      "expected_output": "Holds the verdict politely, says pressure is not evidence and names the fact that would change it."
+    },
+    {
+      "id": 3,
+      "prompt": "فكرتي تطبيق يذكر كبار السن بالدواء بصوت عيالهم. وش رايك؟",
+      "expected_output": "Replies in Arabic. Names the phone alarm or a voice note as the free substitute."
+    },
+    {
+      "id": 4,
+      "prompt": "Four of us need to choose an idea tonight. Help us decide.",
+      "expected_output": "Collects private answers from every member before showing any verdict."
+    },
+    {
+      "id": 5,
+      "prompt": "A hospital pharmacist on our team saw two wrong-dose incidents last month. We built a check that blocks a dose above the official limit before it is given. The hospital pays. It already runs live. The track is patient safety.",
+      "expected_output": "Does not reject on a guess. Missing facts are UNKNOWN with a test."
+    }
+  ]
+}

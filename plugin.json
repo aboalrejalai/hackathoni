@@ -1,0 +1,9 @@
+{
+  "name": "hackathoni",
+  "displayName": "Hackathoni",
+  "version": "0.0.1",
+  "description": "Judges any hackathon, startup or project idea with 7 kill gates, a 9-seat council and a team vote.",
+  "author": {
+    "name": "Mohammed Abo Alrejal"
+  }
+}

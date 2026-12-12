@@ -1,0 +1,31 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "hackathoni",
+  "description": "Judges any hackathon, startup or project idea with 7 kill gates, a 9-seat council and a team vote.",
+  "owner": {
+    "name": "Mohammed Abo Alrejal",
+    "url": "https://github.com/aboalrejalai"
+  },
+  "plugins": [
+    {
+      "name": "hackathoni",
+      "source": "./",
+      "description": "Judges any hackathon, startup or project idea with 7 kill gates, a 9-seat council and a team vote.",
+      "version": "0.0.1",
+      "author": {
+        "name": "Mohammed Abo Alrejal"
+      },
+      "category": "productivity",
+      "keywords": [
+        "hackathon",
+        "idea-validation",
+        "startup",
+        "pitch",
+        "judges",
+        "investors",
+        "council",
+        "agent-skill"
+      ]
+    }
+  ]
+}
